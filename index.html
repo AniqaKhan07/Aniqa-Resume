@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aniqa Khan — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="identity">
+        <h1 class="name">Aniqa Khan</h1>
+        <p class="role">Frontend Developer • BS Software Engineering Student</p>
+      </div>
+      <ul class="contacts">
+        <li>📧 <a href="mailto:aniqakhan7788@gmail.com">aniqakhan7788@gmail.com</a></li>
+        <li>🌐 <a target="_blank" href="https://aniqakhan07.github.io/My-Portfolio">Portfolio</a></li>
+        <li>💻 <a target="_blank" href="https://github.com/AniqaKhan07">GitHub</a></li>
+        <li>🔗 <a target="_blank" href="https://www.linkedin.com/in/aniqa-khan-7638b3344/">LinkedIn</a></li>
+      </ul>
+    </header>
+
+    <!-- Summary -->
+    <section class="section">
+      <h2>Professional Summary</h2>
+      <p>
+        Results-driven Frontend Developer with over 2 years of experience building responsive and user-friendly websites and React.js applications. Skilled in HTML, CSS, JavaScript (ES6+) and React with a strong record of delivering successful client projects. Currently developing a MERN Stack Voting App. Passionate about clean code, scalable components and modern UI/UX.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section class="section">
+      <h2>Core Skills</h2>
+      <ul class="tags">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>React.js</li>
+        <li>Responsive Design</li><li>Cross-Browser Compatibility</li>
+        <li>Git & GitHub</li><li>UI/UX</li><li>Debugging</li>
+      </ul>
+    </section>
+
+    <!-- Experience -->
+    <section class="section">
+      <h2>Professional Experience</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>Freelance Frontend Developer</h3>
+          <span class="meta">Self-Employed • 2023 – Present</span>
+        </div>
+        <ul>
+          <li>Designed and deployed 5+ responsive websites for small businesses ensuring 100% mobile compatibility.</li>
+          <li>Built portfolio and blog sites with clean UI, semantic HTML and smooth navigation.</li>
+          <li>Translated client requirements into functional and visually appealing web solutions resulting in repeat business.</li>
+          <li>Applied SEO best practices to improve search engine visibility.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section class="section">
+      <h2>Projects</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>MediGlobal Website <span class="pill">Client Project</span></h3>
+          <a class="link" target="_blank" href="https://mediglobal-web.netlify.app">Live Demo</a>
+        </div>
+        <ul>
+          <li>Collaborated with a team to build a healthcare website and developed the UI with routing functionality.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Portfolio Website</h3>
+          <a class="link" target="_blank" href="https://aniqakhan07.github.io/My-Portfolio/">Live Demo</a>
+        </div>
+        <ul>
+          <li>Developed a responsive portfolio to showcase skills, projects and contact details.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>To-Do List App (React.js)</h3>
+          <a class="link" target="_blank" href="https://68ad641323892b050e03df5f--singular-dasik-2a5321.netlify.app/">Live Demo</a>
+        </div>
+        <ul>
+          <li>Created a task management app with add and remove functionality using component-based architecture.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Multi-Election Voting App (MERN) <span class="pill">In Progress</span></h3>
+        </div>
+        <ul>
+          <li>Developing a secure voting system with authentication, an admin dashboard and real-time results.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Education + Certifications -->
+    <section class="section two-col">
+      <div>
+        <h2>Education</h2>
+        <p><strong>BS Software Engineering</strong> — Virtual University of Pakistan (2025 – Ongoing)</p>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Web & Mobile App Development — SMIT</li>
+          <li>JavaScript & React — Online Training</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© <span id="year"></span> Aniqa Khan • Open to Frontend roles and internships</p>
+    </footer>
+  </main>
+
+  <script>
+    // Update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
