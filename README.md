@@ -14,7 +14,7 @@ Designed to be **clean, responsive, and ATS-friendly**, showcasing my skills, pr
 ---
 
 ## 🌐 Live Demo
-👉 [View Resume](https://aniqakhan07.github.io/resume)  
+👉 [View Resume](https://aniqakhan07.github.io/Aniqa-Resume/)  
 
 ---
 
